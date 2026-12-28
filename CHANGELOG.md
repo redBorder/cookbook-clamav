@@ -1,6 +1,13 @@
 cookbook-clamav CHANGELOG
 ===============
 
+## 0.1.4
+
+  - Miguel Negrón
+    - [0de4841] Merge pull request #8 from redBorder/feature/sbom
+  - manegron
+    - [0de4841] Generate the SBOM and the vulnerability report of each release
+
 ## 0.1.3
 
   - Miguel Negrón
