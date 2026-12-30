@@ -1,6 +1,13 @@
 cookbook-clamav CHANGELOG
 ===============
 
+## 0.1.7
+
+  - Miguel Negrón
+    - [f8b0b43] Merge pull request #14 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [1901a25] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.1.6
 
   - Miguel Negrón
