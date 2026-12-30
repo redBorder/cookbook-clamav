@@ -1,6 +1,13 @@
 cookbook-clamav CHANGELOG
 ===============
 
+## 0.1.6
+
+  - Miguel Negrón
+    - [294f0ad] Merge pull request #13 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [0f53f86] Update the pinned actions to their Node 24 versions
+
 ## 0.1.5
 
   - Miguel Negrón
