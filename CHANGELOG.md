@@ -1,6 +1,13 @@
 cookbook-clamav CHANGELOG
 ===============
 
+## 0.1.5
+
+  - Miguel Negrón
+    - [0237454] Merge pull request #9 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [3b0b7ba] Pin the CI tools and restrict the workflow token
+
 ## 0.1.4
 
   - Miguel Negrón
